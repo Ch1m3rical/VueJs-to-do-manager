@@ -59,4 +59,4 @@ styles.css
 
 ## Author
 
-- Your Name <you@example.com>
+- Wiktor <https://github.com/Ch1m3rical>
